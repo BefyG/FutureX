@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - FutureX</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.container{
+    max-width:1000px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 0 40px rgba(0,0,0,0.5);
+    animation:fadeUp 1.2s ease forwards;
+    opacity:0;
+    transform:translateY(30px);
+}
+
+@keyframes fadeUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+h1 span{
+    color:#00f7ff;
+}
+
+p{
+    font-size:17px;
+    line-height:1.8;
+    opacity:0.9;
+    margin-bottom:20px;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.stat{
+    flex:1;
+    min-width:200px;
+    margin:15px;
+    padding:25px;
+    background:rgba(255,255,255,0.08);
+    border-radius:15px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.stat:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00f7ff;
+}
+
+.stat h2{
+    font-size:32px;
+    color:#00f7ff;
+}
+
+.stat p{
+    font-size:14px;
+    margin-top:5px;
+    opacity:0.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:12px 35px;
+    border-radius:40px;
+    background:#00f7ff;
+    color:black;
+    font-weight:600;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 25px #00f7ff;
+}
+
+.center{
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>About <span>FutureX</span></h1>
+
+    <p>
+        FutureX is built on innovation, creativity, and bold digital execution.
+        We design and develop immersive web experiences that combine performance
+        with modern aesthetics.
+    </p>
+
+    <p>
+        Our team focuses on scalable solutions, strategic UI/UX systems,
+        and forward-thinking digital products that help brands stand out
+        in competitive markets.
+    </p>
+
+    <div class="stats">
+        <div class="stat">
+            <h2>120+</h2>
+            <p>Projects Completed</p>
+        </div>
+        <div class="stat">
+            <h2>50+</h2>
+            <p>Happy Clients</p>
+        </div>
+        <div class="stat">
+            <h2>5 Years</h2>
+            <p>Experience</p>
+        </div>
+    </div>
+
+    <div class="center">
+        <a href="home.html" class="btn">Back Home</a>
+    </div>
+</div>
+
+</body>
+</html>
